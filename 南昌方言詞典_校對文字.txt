@@ -8357,3 +8357,43 @@ aŋ/aʔ—en/et（二等）；aŋ/aʔ—in/it（三等知章組）；iaŋ/iaʔ�
 詞典正文　1—294
 南昌方言義類索引　295
 南昌方言條目首字筆畫索引　351
+
+=== 後附：南昌話拼音—國際音標對照（後端 NCDICT）===
+來源：YuZong/src/main/java/com/shuowen/yuzong/linguistics/pinyinv2/lac/Dict_NanchangFangyanCidian.java；聲母、介母、韻尾及組合流程見同目錄的 LACDictionary.java、LACNormalDict.java；顯示格式見 IPAFormatter.java、LACIPA.java。
+用法：一般音節按「聲母＋韻母＋調號」轉寫；韻母表已包含介母的轉換。一般音節僅支援表內的 64 個韻母，表外韻母不返回記音。下表是後端 NCDICT 的記音規則，原書印刷音標仍須對照掃描頁校核。∅ 表示輸出空字串。
+
+聲母（拼音 → 後端記音；採用 CHINESE_SPECIAL 格式）
+∅ → ∅
+b → p　p → p'　m → m　f → f
+d → t　t → t'　l → l
+g → k　k → k'　ŋ → ŋ　h → h
+j → tɕ　q → tɕ'　n → ȵ　x → ɕ
+z → ts　c → ts'　s → s
+
+韻母（拼音 → 後端記音；僅列本詞典支援的 64 個韻母）
+a → a　o → o　e → e　ọ → ɵ　ı → ɿ
+i → i　ia → ia　ie → ie　u → u　ua → ua　uo → uo　ue → ue　ü → y　üe → ye
+ai → ai　oi → oi　ẹi → ɨi　ei → ei　ui → ui　uai → uai
+au → au　iu → iu　eu → εu　ẹu → ɨu　ieu → iεu
+an → an　uan → uan　on → on　uon → uon　üon → yon
+en → εn　ien → iεn　ẹn → ɨn　in → in　un → un　ün → yn
+aŋ → aŋ　iaŋ → iaŋ　uaŋ → uaŋ　oŋ → ɔŋ　ioŋ → iɔŋ　uoŋ → uɔŋ　uŋ → uŋ　iuŋ → iuŋ
+at → at　uat → uat　ot → ot　uot → uot　üot → yot
+et → εt　iet → iεt　uet → uεt　ẹt → ɨt　it → it　ut → ut　üt → yt
+ak → aʔ　iak → iaʔ　uak → uaʔ　ok → ɔʔ　iok → iɔʔ　uok → uɔʔ　uk → uʔ　iuk → iuʔ
+
+獨用鼻音（拼音 → 後端記音）：m → m̩　n → n̩　ŋ → ŋ̍
+
+聲調（拼音調號 → 後端五度調值 → FIVE_DEGREE_LINE 的輸出）
+無調號 → 不加調號
+0 → 輕聲 → 在音節前加 ·
+1 → 42 → 在音節後加 ˦˨
+2 → 24 → 在音節後加 ˨˦
+3 → 213 → 在音節後加 ˨˩˧
+4 → 35 → 在音節後加 ˧˥
+5 → 11 → 在音節後加 ˩˩˩
+6 → 5 → 在音節後加 ˥
+7 → 2 → 在音節後加 ˨
+例：ba1 → pa˦˨；m0 → ·m̩。後端此詞典不輸出 33、55、77 等變調調號。
+
+格式備註：上表沿用後端預設的 CHINESE_SPECIAL 音節樣式與 FIVE_DEGREE_LINE 聲調樣式；若選 STANDARD_IPA 音節樣式，相關記號會再轉爲 ʰ、ɹ̩、ṉʲ、t͡s、t͡ɕ 等形式。
