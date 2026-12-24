@@ -8381,15 +8381,15 @@ j → tɕ　q → tɕ'　n → ȵ　x → ɕ
 z → ts　c → ts'　s → s
 
 韻母（拼音 → 後端記音；僅列本詞典支援的 64 個韻母）
-a → a　o → o　e → e　ọ → ɵ　ı → ɿ
-i → i　ia → ia　ie → ie　u → u　ua → ua　uo → uo　ue → ue　ü → y　üe → ye
-ai → ai　oi → oi　ẹi → ɨi　ei → ei　ui → ui　uai → uai
-au → au　iu → iu　eu → εu　ẹu → ɨu　ieu → iεu
+a → a　o → o　ë → e　ọ → ɵ　ı → ɿ
+i → i　ia → ia　ië → ie　u → u　ua → ua　uo → uo　uë → ue　ü → y　üë → ye
+ai → ai　oi → oi　ẹi → ɨi　ëi → ei　ui → ui　uai → uai
+au → au　iu → iu　ëu → εu　ẹu → ɨu　iëu → iεu
 an → an　uan → uan　on → on　uon → uon　üon → yon
-en → εn　ien → iεn　ẹn → ɨn　in → in　un → un　ün → yn
+ën → εn　ien → iεn　ẹn → ɨn　in → in　un → un　ün → yn
 aŋ → aŋ　iaŋ → iaŋ　uaŋ → uaŋ　oŋ → ɔŋ　ioŋ → iɔŋ　uoŋ → uɔŋ　uŋ → uŋ　iuŋ → iuŋ
 at → at　uat → uat　ot → ot　uot → uot　üot → yot
-et → εt　iet → iεt　uet → uεt　ẹt → ɨt　it → it　ut → ut　üt → yt
+ët → εt　iët → iεt　uët → uεt　ẹt → ɨt　it → it　ut → ut　üt → yt
 ak → aʔ　iak → iaʔ　uak → uaʔ　ok → ɔʔ　iok → iɔʔ　uok → uɔʔ　uk → uʔ　iuk → iuʔ
 
 獨用鼻音（拼音 → 後端記音）：m → m̩　n → n̩　ŋ → ŋ̍
